@@ -4,6 +4,8 @@ import Image from "next/image";
 import { TypeAnimation } from "react-type-animation";
 import { portfolioData } from "@/data/portfolio";
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 export default function Hero() {
   return (
     <section
@@ -137,7 +139,7 @@ export default function Hero() {
 
           {/* RESUME */}
           <a
-            href="/Preethi_Gajawada_Resume.pdf"
+            href={`${basePath}/Preethi_Gajawda_Resume.pdf`}
             download
             className="
               px-6 py-4 
@@ -165,7 +167,7 @@ export default function Hero() {
         {/* IMAGE */}
         <div className="relative rounded-full border-4 border-emerald-400/60 p-2 shadow-[0_0_60px_rgba(16,185,129,0.5)]">
           <Image
-            src="/profile.jpg"
+            src={`${basePath}/profile.jpg`}
             width={350}
             height={350}
             alt="profile"
