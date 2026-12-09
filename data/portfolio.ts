@@ -9,7 +9,6 @@ export const portfolioData = {
   stats: [
     { label: "Projects", value: "10+" },
     { label: "GPA", value: "4.0" },
-    { label: "Publications", value: "2" },
   ],
 
   about:
@@ -90,6 +89,57 @@ export const portfolioData = {
     ],
   },
 ],
+
+  research: [
+    {
+      title: "HealthBridge AI: An Inclusive and Secure Conversational Assistant for Remote Patient Monitoring",
+      status: "IEEE UEMCON 2026 · Conference paper",
+      description:
+        "Built a multilingual assistant that uses retrieval-augmented generation to answer questions about remote patient monitoring. The design uses role-based authorization and limits the patient data sent to the language model.",
+      paper: {
+        label: "Read IEEE paper",
+        url: "https://doi.org/10.1109/UEMCON70256.2026.11775545",
+      },
+    },
+    {
+      title: "DEIAB-Centered Design of a Multilingual and Voice-Enabled Healthcare Monitoring Application",
+      status: "IEEE UEMCON 2026 · Conference paper",
+      description:
+        "Designed a healthcare monitoring interface with multilingual voice interaction. The work examines how language choice, speech input, and spoken responses can make monitoring information easier to access.",
+      paper: {
+        label: "Read IEEE paper",
+        url: "https://doi.org/10.1109/UEMCON70256.2026.11775489",
+      },
+    },
+    {
+      title: "NEUNI@LT-EDI 2026: Counter Narrative Generation on Homophobic and Transphobic Comments",
+      status: "ACL LT-EDI 2026 · Workshop paper",
+      description:
+        "Used DSPy prompt optimization to generate counter-narratives in English and Tamil without fine-tuning. The team placed third in the shared task.",
+      paper: {
+        label: "Read ACL Anthology paper",
+        url: "https://aclanthology.org/2026.ltedi-1.24/",
+      },
+    },
+    {
+      title: "Ovarian Lesion Segmentation and Classification",
+      status: "Ongoing research · Medical imaging",
+      description:
+        "Compared seven segmentation architectures on ovarian ultrasound images and used predicted lesion masks to guide classification. DS2Net achieved a validation Dice score of 0.846 on the OTU_2d dataset.",
+    },
+    {
+      title: "MathShield & SymbolicSafetyBench",
+      status: "Ongoing research · AI safety",
+      description:
+        "Developing a benchmark and an inference-time defense for LLM safety when intent is expressed in mathematical notation. The evaluation uses matched benign examples to measure whether models can identify harmful intent while still answering legitimate mathematical questions.",
+    },
+    {
+      title: "Security and Privacy for Healthcare IoT",
+      status: "Ongoing research · IoT security",
+      description:
+        "Developing a framework that links threats across connected devices, cloud services, and AI assistants to security controls and the evidence needed to verify those controls.",
+    },
+  ],
 
   projects: [
   

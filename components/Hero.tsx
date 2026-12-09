@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { TypeAnimation } from "react-type-animation";
+import { portfolioData } from "@/data/portfolio";
 
 export default function Hero() {
   return (
@@ -84,18 +85,12 @@ export default function Hero() {
 
         {/* STATS */}
         <div className="mt-10 flex gap-10">
-          <div>
-            <p className="text-emerald-400 text-2xl font-bold">10+</p>
-            <p className="text-gray-500 text-sm">Projects</p>
-          </div>
-          <div>
-            <p className="text-emerald-400 text-2xl font-bold">4.0</p>
-            <p className="text-gray-500 text-sm">GPA</p>
-          </div>
-          <div>
-            <p className="text-emerald-400 text-2xl font-bold">2</p>
-            <p className="text-gray-500 text-sm">Publications</p>
-          </div>
+          {portfolioData.stats.map(({ label, value }) => (
+            <div key={label}>
+              <p className="text-emerald-400 text-2xl font-bold">{value}</p>
+              <p className="text-gray-500 text-sm">{label}</p>
+            </div>
+          ))}
         </div>
 
         {/* 🚀 BUTTONS (FIXED POSITION) */}
@@ -115,7 +110,7 @@ export default function Hero() {
               transition
             "
           >
-            Let's Talk →
+            Let&apos;s Talk →
           </a>
 
           {/* VIEW WORK */}
@@ -131,6 +126,13 @@ export default function Hero() {
             "
           >
             View Work
+          </a>
+
+          <a
+            href="#research"
+            className="rounded-md border border-white/20 px-6 py-4 text-white transition hover:border-white/40"
+          >
+            Research &amp; Publications
           </a>
 
           {/* RESUME */}

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 
-const navItems = ["home", "about", "experience", "projects", "skills", "contact"];
+const navItems = ["home", "about", "experience", "projects", "research", "skills", "contact"];
 
 export default function Navbar() {
   return (
@@ -13,7 +13,7 @@ export default function Navbar() {
           <span className="text-emerald-400">.</span>
         </div>
 
-        <div className="hidden md:flex gap-6 text-sm">
+        <div className="hidden gap-4 text-sm md:flex lg:gap-6">
           {navItems.map((item) => (
             <Link key={item} href={`#${item}`} className="hover:text-emerald-400">
               {item.toUpperCase()}
