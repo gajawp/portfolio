@@ -18,11 +18,12 @@ export const portfolioData = {
   {
     company: "InSightX Lab",
     role: "ML Engineer Intern",
-    period: "Jan 2026 - Present",
+    period: "Jan 2026 - June 2026",
     points: [
       "Building a DSPy-based multilingual, multimodal counter-narrative system using LLM pipelines, RAG, and prompt optimization to improve fairness and bias mitigation",
       "Designing LLM-as-Judge evaluation pipelines with multi-objective reward functions to optimize quality, safety, and fairness",
       "Ranked 3rd globally in the ACL Counter-Narrative Generation Shared Task by developing a DSPy-based RAG pipeline",
+      
     ],
     tech: [
       "Python",
@@ -135,7 +136,7 @@ export const portfolioData = {
     },
     {
       title: "Security and Privacy for Healthcare IoT",
-      status: "Ongoing research · IoT security",
+      status: "Submitted to ACM · Awaiting decision",
       description:
         "Developing a framework that links threats across connected devices, cloud services, and AI assistants to security controls and the evidence needed to verify those controls.",
     },
