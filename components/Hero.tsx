@@ -139,7 +139,7 @@ export default function Hero() {
 
           {/* RESUME */}
           <a
-            href={`${basePath}/Preethi_Gajawda_Resume.pdf`}
+            href={`${basePath}/Preethi_Gajawada_AI_ML_WA_A.pdf`}
             download
             className="
               px-6 py-4 
